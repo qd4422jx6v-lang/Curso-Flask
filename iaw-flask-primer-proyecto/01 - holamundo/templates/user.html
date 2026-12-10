@@ -1,0 +1,6 @@
+{% extends "base.html" %} <!-- Aquí le estamos indicando que cargue lo que tiene en base.html-->
+<!-- y a continuación metemos lo específico de index.html-->
+{% block content %}
+<h1>Bienvenido, {{ username | capitalize }}.</h1>
+
+{% endblock %}
